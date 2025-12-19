@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.playstoresite",
+      "sha256_cert_fingerprints": [
+        "A7:6C:A1:3C:A0:F5:75:6F:C7:21:57:A2:33:56:B7:5F:59:84:2D:26:8B:FE:82:26:98:4A:E3:27:3B:86:B1:EE"
+      ]
+    }
+  }
+]
